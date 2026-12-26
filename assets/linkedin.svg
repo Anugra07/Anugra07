@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="38" viewBox="0 0 98 38">
+<title>LinkedIn</title>
+<path fill="#160f35" d="M4 0h90v38h-90z"/>
+<path fill="#160f35" d="M0 4h98v30h-98z"/>
+<path fill="#ac96ff" d="M4 35h90v3h-90z"/>
+<path fill="#ac96ff" d="M13 16h3v8h-3z"/>
+<path fill="#ac96ff" d="M13 11h3v3h-3z"/>
+<path fill="#ac96ff" d="M18 16h3v1h1v-1h4v1h1v7h-3v-6h-2v1h-1v5h-3z"/>
+<text x="33" y="23" font-family="Menlo,Consolas,monospace" font-weight="bold" font-size="13" fill="#ffedb7" text-anchor="start">LinkedIn</text>
+</svg>

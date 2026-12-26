@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="38" viewBox="0 0 74 38">
+<title>Email</title>
+<path fill="#160f35" d="M4 0h66v38h-66z"/>
+<path fill="#160f35" d="M0 4h74v30h-74z"/>
+<path fill="#66f0d5" d="M4 35h66v3h-66z"/>
+<path fill="#66f0d5" d="M12 12h16v11h-16z"/>
+<path fill="#160f35" d="M13 13h14v1h-2v2h-2v1h-2v1h-2v-1h-2v-1h-2v-2h-2z"/>
+<text x="33" y="23" font-family="Menlo,Consolas,monospace" font-weight="bold" font-size="13" fill="#ffedb7" text-anchor="start">Email</text>
+</svg>
